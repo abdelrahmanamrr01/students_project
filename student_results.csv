@@ -1,0 +1,201 @@
+student_id,gender,major,study_hours_per_week,attendance_percent,sleep_hours,previous_grade,extra_activities,final_grade
+1,Male,Business,2.7,79,7.6,70,Yes,57
+2,Female,Business,2.9,87,7.3,60,No,58
+3,Female,BIS,18.5,80,6.7,78,No,75
+4,Male,Computer Science,8.0,80,6.2,64,No,69
+5,Female,Business,24.6,78,5.3,84,No,88
+6,Female,Business,18.2,79,6.4,73,Yes,87
+7,Male,BIS,12.6,58,7.5,78,No,75
+8,Male,Business,19.1,89,8.5,78,Yes,95
+9,Female,Business,25.6,81,5.9,82,No,92
+10,Male,BIS,27.6,63,6.0,75,No,93
+11,Female,BIS,5.9,80,5.3,72,No,59
+12,Male,Computer Science,29.9,89,7.9,73,Yes,91
+13,Male,Business,24.2,76,7.0,43,No,92
+14,Male,Business,21.0,99,8.4,72,No,83
+15,Female,BIS,14.2,51,7.7,79,Yes,71
+16,Male,Business,26.4,75,8.4,67,Yes,91
+17,Male,Business,18.8,74,6.8,49,No,86
+18,Male,BIS,8.7,76,6.6,69,Yes,60
+19,Female,BIS,28.5,87,8.1,48,Yes,85
+20,Female,Business,13.2,75,5.8,83,Yes,74
+21,Male,BIS,11.5,73,6.3,73,Yes,75
+22,Male,BIS,27.4,83,6.4,73,Yes,100
+23,Male,Business,22.3,92,5.7,73,No,93
+24,Male,BIS,4.7,69,7.3,53,Yes,62
+25,Female,BIS,22.4,82,6.3,77,Yes,95
+26,Male,Computer Science,9.8,80,9.5,50,Yes,75
+27,Male,BIS,29.1,100,5.8,79,Yes,100
+28,Male,Computer Science,6.6,92,6.8,91,No,71
+29,Female,Computer Science,6.3,71,9.5,59,No,62
+30,Male,BIS,18.4,57,6.8,89,Yes,92
+31,Male,BIS,18.7,76,6.0,90,Yes,93
+32,Male,Business,19.3,66,7.6,44,Yes,73
+33,Female,Business,8.7,66,7.9,69,Yes,73
+34,Female,BIS,19.4,75,6.6,58,Yes,78
+35,Male,Computer Science,26.6,75,7.3,81,Yes,88
+36,Female,Business,28.1,100,8.3,70,Yes,100
+37,Female,Computer Science,18.9,78,6.0,66,No,76
+38,Male,Computer Science,4.6,71,7.2,93,No,69
+39,Female,BIS,17.4,78,6.9,94,Yes,92
+40,Male,Business,25.4,74,6.5,79,Yes,95
+41,Male,Computer Science,21.1,74,5.8,49,Yes,74
+42,Male,BIS,29.3,89,4.5,91,No,99
+43,Male,Computer Science,9.5,81,6.2,88,Yes,69
+44,Female,BIS,11.8,90,4.6,75,No,81
+45,Female,Computer Science,26.2,89,6.6,64,No,87
+46,Male,BIS,26.6,79,8.4,75,No,94
+47,Female,Computer Science,14.2,86,6.7,78,Yes,79
+48,Female,Business,2.0,93,6.1,68,Yes,57
+49,Female,Computer Science,4.0,74,5.9,63,No,68
+50,Female,Business,20.7,71,8.4,65,No,81
+51,Male,Business,19.2,75,8.2,82,No,86
+52,Female,Business,15.0,72,7.1,47,Yes,73
+53,Male,Business,9.9,71,5.4,97,Yes,82
+54,Female,Business,8.3,81,7.1,72,Yes,78
+55,Female,Computer Science,26.8,63,5.9,63,Yes,89
+56,Male,Business,27.0,96,4.9,73,No,90
+57,Male,BIS,27.7,85,7.2,58,No,92
+58,Female,Computer Science,25.3,56,6.0,71,No,76
+59,Female,BIS,23.4,63,6.6,71,No,84
+60,Female,BIS,11.4,84,6.5,79,Yes,81
+61,Male,Business,3.8,67,7.6,65,No,62
+62,Male,Computer Science,26.0,81,5.6,83,No,92
+63,Male,Computer Science,15.7,78,8.2,58,No,81
+64,Male,Business,25.5,100,5.2,46,Yes,86
+65,Female,BIS,5.8,76,6.9,66,No,66
+66,Female,Computer Science,9.8,92,6.4,79,Yes,72
+67,Male,Computer Science,20.2,83,5.1,73,Yes,72
+68,Male,BIS,8.7,74,6.9,85,No,70
+69,Male,Computer Science,19.0,99,6.4,73,No,83
+70,Male,BIS,28.0,57,5.6,52,Yes,91
+71,Male,BIS,4.9,83,4.5,67,Yes,62
+72,Female,Computer Science,20.5,96,7.5,84,No,92
+73,Female,BIS,28.9,65,5.1,69,No,82
+74,Female,Business,15.0,87,5.4,68,Yes,81
+75,Female,Computer Science,8.8,64,7.2,70,No,67
+76,Female,BIS,7.9,83,5.8,86,No,66
+77,Male,Business,16.5,83,7.6,59,Yes,83
+78,Female,Business,20.1,59,6.9,79,Yes,84
+79,Female,Computer Science,15.3,68,6.6,72,No,70
+80,Female,Computer Science,9.0,86,7.3,83,Yes,81
+81,Male,BIS,22.7,77,8.4,73,Yes,84
+82,Female,BIS,8.4,81,7.0,63,Yes,69
+83,Female,Business,21.5,97,8.5,48,No,86
+84,Female,Computer Science,14.3,82,7.2,85,Yes,81
+85,Female,Computer Science,4.1,77,6.5,81,No,70
+86,Male,BIS,5.3,81,5.2,74,No,60
+87,Female,Computer Science,10.3,69,6.1,68,Yes,68
+88,Male,BIS,9.4,88,7.2,65,No,70
+89,Female,Computer Science,10.2,82,8.7,68,Yes,71
+90,Male,Computer Science,13.9,63,6.3,91,Yes,73
+91,Male,BIS,24.2,61,5.5,83,No,82
+92,Female,Business,21.6,93,6.3,67,Yes,88
+93,Female,Computer Science,18.9,89,6.9,61,Yes,75
+94,Female,Business,18.1,81,6.1,59,No,76
+95,Female,BIS,19.8,75,6.8,66,Yes,86
+96,Female,BIS,13.5,62,6.9,56,Yes,74
+97,Male,Computer Science,10.8,66,9.5,60,Yes,75
+98,Female,Business,13.6,84,7.9,73,Yes,73
+99,Female,BIS,17.4,92,6.2,70,Yes,81
+100,Male,Business,10.7,92,6.9,76,Yes,88
+101,Male,Computer Science,20.1,96,9.1,67,No,97
+102,Female,Computer Science,8.8,69,6.4,85,Yes,69
+103,Female,BIS,23.6,87,5.9,74,Yes,87
+104,Female,Computer Science,25.4,65,6.0,81,No,83
+105,Female,Computer Science,17.5,67,6.4,69,Yes,81
+106,Female,Business,8.5,81,6.4,71,No,61
+107,Male,Computer Science,15.9,94,7.1,52,No,72
+108,Female,BIS,2.4,95,8.7,77,No,70
+109,Female,Computer Science,20.2,94,4.9,79,No,82
+110,Female,Business,26.4,84,6.9,54,Yes,81
+111,Male,Business,14.2,94,7.8,81,No,80
+112,Male,BIS,11.1,91,7.2,64,No,75
+113,Male,Business,6.8,100,8.0,65,Yes,72
+114,Female,BIS,19.9,63,7.2,83,No,79
+115,Male,Business,4.1,100,5.6,63,No,77
+116,Female,Computer Science,7.6,70,7.7,73,No,74
+117,Female,Business,2.6,86,5.7,96,Yes,71
+118,Female,Business,25.3,97,5.6,75,Yes,100
+119,Male,Business,19.4,72,5.1,60,Yes,69
+120,Male,Business,10.7,65,7.4,71,No,67
+121,Female,Computer Science,6.9,90,7.9,87,No,74
+122,Female,BIS,27.6,100,5.7,65,Yes,100
+123,Male,Computer Science,5.9,100,6.3,67,No,55
+124,Female,BIS,2.4,67,6.5,64,No,50
+125,Female,Business,5.0,80,7.1,84,Yes,66
+126,Male,Business,19.8,62,7.2,68,Yes,78
+127,Female,BIS,29.9,87,7.4,60,No,94
+128,Female,Business,18.4,76,4.3,59,No,65
+129,Male,Computer Science,21.3,83,8.1,73,No,92
+130,Female,Business,3.7,75,9.5,93,Yes,71
+131,Male,Business,20.0,78,6.7,74,Yes,81
+132,Male,Business,3.9,81,6.0,77,No,74
+133,Male,BIS,9.8,100,6.4,51,Yes,70
+134,Male,Business,5.7,67,8.4,70,No,64
+135,Male,BIS,22.8,60,6.5,51,Yes,79
+136,Male,Computer Science,28.5,100,7.4,82,No,97
+137,Male,Business,3.7,68,7.0,67,No,54
+138,Male,BIS,11.0,84,7.3,61,No,67
+139,Female,Computer Science,14.7,76,6.5,65,Yes,66
+140,Female,Computer Science,26.9,61,8.0,56,No,89
+141,Female,Computer Science,20.6,75,7.3,76,Yes,86
+142,Female,BIS,4.7,78,4.6,57,No,55
+143,Male,Business,13.5,100,4.8,48,Yes,79
+144,Female,Computer Science,11.8,73,6.4,67,Yes,69
+145,Female,Computer Science,5.2,78,7.6,58,Yes,67
+146,Female,Business,2.8,77,8.8,82,Yes,67
+147,Female,BIS,3.9,78,4,84,No,66
+148,Female,Computer Science,11.5,67,8.2,75,Yes,68
+149,Male,BIS,6.4,67,5.6,70,No,69
+150,Female,Business,13.6,83,8.2,69,No,80
+151,Female,Business,3.3,67,7.8,82,Yes,66
+152,Female,BIS,10.1,90,7.8,66,Yes,77
+153,Female,Business,4.0,82,6.5,99,No,72
+154,Female,Business,18.1,77,5.6,74,No,80
+155,Female,BIS,25.3,85,6.6,77,No,89
+156,Male,Business,13.1,76,7.8,68,Yes,79
+157,Male,Business,27.4,69,8.4,81,Yes,88
+158,Male,BIS,9.2,83,7.4,72,No,70
+159,Female,Computer Science,21.1,93,5.6,83,No,88
+160,Female,BIS,3.9,70,7.2,71,Yes,65
+161,Female,Computer Science,14.7,100,7.6,93,Yes,95
+162,Female,Business,15.0,60,6.1,82,Yes,72
+163,Female,Computer Science,16.0,93,6.5,81,Yes,77
+164,Male,Business,3.1,70,4,56,No,51
+165,Female,Computer Science,12.8,83,5.0,88,No,79
+166,Female,BIS,4.6,76,5.9,69,Yes,56
+167,Male,Computer Science,18.3,87,7.7,90,No,87
+168,Male,BIS,10.7,65,8.3,79,Yes,67
+169,Female,Business,16.2,90,6.9,82,No,82
+170,Male,BIS,30.0,86,7.6,75,Yes,95
+171,Female,Business,26.5,68,5.7,76,Yes,92
+172,Female,Business,3.2,67,8.2,88,No,65
+173,Male,BIS,10.7,85,5.5,78,No,69
+174,Female,Computer Science,23.8,68,6.8,76,Yes,91
+175,Male,Computer Science,20.0,91,5.7,91,Yes,97
+176,Male,Computer Science,23.4,76,9.4,80,Yes,98
+177,Female,Computer Science,28.1,70,7.4,64,Yes,95
+178,Male,Computer Science,2.8,100,5.8,60,Yes,58
+179,Female,BIS,27.7,58,7.2,73,Yes,84
+180,Male,BIS,9.2,88,5.5,70,Yes,66
+181,Male,Computer Science,10.4,92,7.2,76,Yes,73
+182,Male,Computer Science,19.7,63,5.9,72,No,78
+183,Female,BIS,7.2,73,5.5,53,Yes,71
+184,Female,Computer Science,3.2,71,7.6,72,Yes,59
+185,Male,Computer Science,22.5,66,5.3,71,Yes,78
+186,Female,Computer Science,24.8,89,8.7,54,Yes,93
+187,Male,BIS,22.0,83,6.7,78,Yes,98
+188,Female,Computer Science,16.4,95,6.7,72,Yes,93
+189,Female,Computer Science,26.1,97,7.3,69,No,100
+190,Female,Computer Science,27.0,55,8.9,58,No,85
+191,Female,BIS,4.2,62,5.5,62,Yes,56
+192,Female,Computer Science,10.6,70,6.0,68,Yes,65
+193,Female,Business,19.2,64,7.5,73,No,78
+194,Male,Computer Science,28.7,90,8.1,73,Yes,99
+195,Female,BIS,12.1,83,6.7,79,No,81
+196,Female,Computer Science,23.4,67,6.1,58,Yes,86
+197,Male,BIS,22.6,68,6.8,63,No,80
+198,Female,Business,8.0,66,5.6,80,Yes,67
+199,Female,BIS,6.8,71,4,84,No,52
+200,Female,Business,21.9,71,6.5,70,Yes,87
